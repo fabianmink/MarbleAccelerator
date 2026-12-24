@@ -1,3 +1,6 @@
+http-Server with python:
+python -m http.server 8000
+
 Freecad-Export to wrl:
 
 - Visualisation: "6-shaded" (if "1-as" is selected, lines are included)
